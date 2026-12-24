@@ -12,7 +12,7 @@ Try: "how are my plants?", "which ones need water?", "when did I last water the 
 
 ## Install
 
-Node.js 20 or newer, PlantHubOS 1.1.0 or newer, and your computer on the same network as the hub.
+Node.js 22 or newer, PlantHubOS 1.1.0 or newer, and your computer on the same network as the hub.
 
 ```sh
 claude plugin marketplace add nebeleben/planthub-claude
