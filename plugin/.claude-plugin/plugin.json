@@ -1,0 +1,14 @@
+{
+  "name": "planthub",
+  "displayName": "PlantHub",
+  "version": "0.1.0",
+  "description": "Find the PlantHubs on your network and read your plants' soil moisture, temperature, light and history. Read-only.",
+  "author": { "name": "plaiiin" },
+  "license": "Apache-2.0",
+  "homepage": "https://planthubos.com/integrations/",
+  "repository": "https://github.com/nebeleben/planthub-claude",
+  "documentationUrl": "https://github.com/nebeleben/planthub-claude#readme",
+  "supportUrl": "https://github.com/nebeleben/planthub-claude/issues",
+  "privacyPolicyUrl": "https://planthubos.com/privacy/",
+  "keywords": ["planthub", "plants", "soil-moisture", "miflora", "mcp"]
+}

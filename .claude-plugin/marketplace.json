@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "planthub",
+  "description": "PlantHub for Claude Code: find the PlantHubs on your network and ask about your plants, now and over the last 30 days. Read-only.",
+  "owner": { "name": "plaiiin" },
+  "plugins": [
+    {
+      "name": "planthub",
+      "description": "Find the PlantHubs on your network and read your plants' soil moisture, temperature, light and history. Read-only.",
+      "author": { "name": "plaiiin" },
+      "category": "smart-home",
+      "source": "./plugin",
+      "homepage": "https://github.com/nebeleben/planthub-claude",
+      "license": "Apache-2.0"
+    }
+  ]
+}
