@@ -1,7 +1,7 @@
 {
   "name": "planthub",
   "displayName": "PlantHub",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find the PlantHubs on your network and read your plants' soil moisture, temperature, light and history. Read-only.",
   "author": { "name": "plaiiin" },
   "license": "Apache-2.0",
